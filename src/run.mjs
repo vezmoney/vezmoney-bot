@@ -13,10 +13,12 @@ import { PHOTOS, FEED_PHOTOS } from "./photos.mjs";
 import { renderPage, closeBrowser } from "./render.mjs";
 import { createPost, deletePost, whoami } from "./metricool.mjs";
 import { piezaDeHora, piezaFeed } from "./juegos-bot.mjs";
+import { temporada } from "./navidad.mjs";
 
 const cfg = JSON.parse(fs.readFileSync("config.json", "utf8"));
 const args = Object.fromEntries(process.argv.slice(2).map((a) => { const [k, v] = a.replace(/^--/, "").split("="); return [k, v ?? true]; }));
 const DRY = !!args.dry || process.env.DRY_RUN === "true";
+if (args.navidad && cfg.navidad) cfg.navidad.activa = true; // --navidad: prueba la temporada aunque config.json → navidad.activa sea false
 const DRAFT = !!args.draft; // prueba completa: genera, sube la imagen y crea BORRADORES en Metricool (que luego borra); no publica nada
 const FORCE_HOUR = args.hour ?? (process.env.FORCE_HOUR || undefined);
 const FORCE_DATE = args.date ?? (process.env.FORCE_DATE || undefined);
@@ -138,11 +140,15 @@ async function main() {
   let x, fam, tplKey, feed, files;
   if (JUEGOS) {
     const checkFresh = (d) => { if (forced) return; const age = ageMinutes(d.fecha, now.ms); if (age > cfg.maxRateAgeMinutes) throw new Error(`La tasa ${d.cor.label} tiene ${Math.round(age)} min de antigüedad (límite ${cfg.maxRateAgeMinutes}). No publico para no mostrar una tasa vieja.`); };
-    const p = await piezaDeHora(weekday, slot.hour); p.datas.forEach(checkFresh);
+    // temporada de Navidad / fin de año (config.json → navidad): 3 historias del día, el feed de las 10:00 y los saludos (src/navidad.mjs)
+    const nav = temporada(now.date, cfg.navidad, { horas: todaySlots.map((s) => s.hour), cerradas: cfg.closedDates ?? [], closing: ov.closing, weekday });
+    if (nav) summary(`🎄 Temporada: ${nav.etiqueta}${nav.feed ? " · post de temporada" : ""}`);
+    const p = nav?.stories?.[slot.hour] ? await nav.stories[slot.hour]() : await piezaDeHora(weekday, slot.hour); p.datas.forEach(checkFresh);
     const storyFile = `${key}_${p.id}_story.jpg`;
     await renderPage(p.html, { width: 1080, height: 1920, out: path.join("out", storyFile) });
     files = [{ kind: "STORY", file: storyFile }]; x = p.datas[0]; fam = "juego"; tplKey = p.id;
-    if (slot.alsoFeed) { const pf = await piezaFeed(weekday, now.date, cfg.feedsMes); pf.datas.forEach(checkFresh); const feedFile = `${key}_feed.jpg`; await renderPage(pf.html, { width: 1080, height: 1350, out: path.join("out", feedFile) }); files.push({ kind: "POST", file: feedFile, text: pf.caption }); }
+    if (slot.alsoFeed) { const pf = nav?.feed ? await nav.feed() : await piezaFeed(weekday, now.date, cfg.feedsMes); pf.datas.forEach(checkFresh); const feedFile = `${key}_feed.jpg`; await renderPage(pf.html, { width: 1080, height: 1350, out: path.join("out", feedFile) }); files.push({ kind: "POST", file: feedFile, text: pf.caption }); }
+    if (nav?.saludo && slot.hour === nav.saludo.hora) { const saludoFile = `${key}_saludo.jpg`; await renderPage(nav.saludo.html, { width: 1080, height: 1350, out: path.join("out", saludoFile) }); files.push({ kind: "POST", file: saludoFile, text: nav.saludo.caption }); }
   } else {
   ({ x, fam, tplKey, feed } = await buildContext());
   const storyFile = `${key}_${slot.corridor}_story.jpg`;
