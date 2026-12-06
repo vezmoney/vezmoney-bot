@@ -1,0 +1,38 @@
+{
+  "plantilla": "animado",
+  "busqueda": [
+    "pexels:6265853",
+    "pexels:6518084",
+    "pexels:7351683"
+  ],
+  "escenas": [
+    {
+      "texto": "Diciembre se vive en familia, aunque sea a distancia",
+      "resalta": "distancia"
+    },
+    {
+      "texto": "Que en la mesa de Nochebuena nadie falte",
+      "resalta": "nadie"
+    },
+    {
+      "texto": "El abrazo también se envía",
+      "resalta": "abrazo"
+    }
+  ],
+  "duracion": 11,
+  "musica": "positivo",
+  "remate": "Así de fácil envías con VezMoney",
+  "caption": "Diciembre se vive en familia, aunque sea a distancia 🎄\nQue en la mesa de Nochebuena nadie falte: el abrazo también se envía.\nCuéntanos en los comentarios: ¿qué plato no puede faltar en tu casa estas fiestas?\nCotiza y envía en vezmoney.com 💙",
+  "hashtags": [
+    "#VezMoney",
+    "#Navidad",
+    "#Nochebuena",
+    "#FamiliaALaDistancia",
+    "#MigrantesEnChile",
+    "#VenezolanosEnChile",
+    "#EnviarDinero"
+  ],
+  "_idea": "2026-12-06-navidad",
+  "_letra": "A",
+  "_titulo": "Muestra: Navidad en familia, aunque sea a distancia"
+}
