@@ -1,0 +1,40 @@
+{
+  "plantilla": "animado",
+  "busqueda": [
+    "commons:hallaca",
+    "commons:hallacas venezolanas",
+    "family cooking together kitchen happy"
+  ],
+  "escenas": [
+    {
+      "texto": "En Venezuela diciembre huele a hallaca",
+      "resalta": "hallaca"
+    },
+    {
+      "texto": "Cada quien con su tarea en la cocina",
+      "resalta": "cocina"
+    },
+    {
+      "texto": "Desde lejos también pones tu parte",
+      "resalta": "parte"
+    }
+  ],
+  "duracion": 11,
+  "musica": "navidad",
+  "pista": 2,
+  "remate": "Tu aporte llega a casa con VezMoney",
+  "caption": "En Venezuela diciembre huele a hallaca 🫔\nUno lava las hojas, otro amarra, otro prueba el guiso... y desde lejos tú también pones tu parte.\n¿Cuál es tu tarea en la hallacada?\nCotiza y envía en vezmoney.com 💙",
+  "hashtags": [
+    "#VezMoney",
+    "#Navidad",
+    "#MigrantesEnChile",
+    "#FamiliaALaDistancia",
+    "#EnviarDinero",
+    "#Hallacas",
+    "#VenezolanosEnChile"
+  ],
+  "fecha_publicacion": "2026-12-15",
+  "_idea": "2026-12-07-hallaca",
+  "_letra": "A",
+  "_titulo": "La hallaca une a la familia"
+}

@@ -7,10 +7,10 @@ import { spawnSync } from "node:child_process";
 import { renderPng, closeBrowser } from "../render.mjs";
 import { overlaysReel, ESTILOS_REEL } from "./disenos.mjs";
 import { descargarVideo } from "./fuentes-video.mjs";
+import { pista } from "./musica.mjs";
 
 const run = (cmd, args) => { const r = spawnSync(cmd, args, { encoding: "utf8", maxBuffer: 50 * 1024 * 1024 }); if (r.status) throw new Error(`${cmd} falló: ${(r.stderr || "").split("\n").slice(-6).join(" | ")}`); return r.stdout.trim(); };
 const tiene = (f) => run("ffprobe", ["-v", "error", "-select_streams", "a", "-show_entries", "stream=codec_type", "-of", "csv=p=0", f]).includes("audio");
-const pista = (cat, id) => { const n = 1 + ([...id].reduce((a, c) => a + c.charCodeAt(0), 0) % 2), f = `assets/musica/${cat}_${n}.mp3`; return fs.existsSync(f) ? f : null; };
 
 export async function crearReel(pieza, id, { token, local } = {}) {
   const dir = "out/tendencias/tmp"; fs.mkdirSync(dir, { recursive: true });
@@ -27,7 +27,7 @@ export async function crearReel(pieza, id, { token, local } = {}) {
 
   // audio: original (voz/ambiente del creador), musica (pista propia de VezMoney, con licencia) o silencio
   let modo = pieza.audio || "original", musica = null;
-  if (modo === "musica") { musica = pista(pieza.musica || "positivo", id); if (!musica) modo = "silencio"; }
+  if (modo === "musica") { musica = pista(pieza.musica || "positivo", id, pieza.pista); if (!musica) modo = "silencio"; }
   if (modo === "original" && !tiene(src)) modo = "silencio";
   const entradas = ["-ss", String(inicio), "-t", d, "-i", src, "-loop", "1", "-t", d, "-i", pa, "-loop", "1", "-t", d, "-i", pb, ...(musica ? ["-stream_loop", "-1", "-i", musica] : [])];
   // con el estilo «arriba» se recortan las barras negras del video original para que se vea lo más grande posible

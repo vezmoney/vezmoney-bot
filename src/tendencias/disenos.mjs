@@ -123,7 +123,7 @@ export const ESTILOS_REEL = {
   sutil: { vy: 0, vh: 1920, fondo: "black" },     // lo menos invasivo: encabezado chico y barra final delgada (videos con mucho texto propio o texto ya publicable)
 };
 export const AUDIOS_REEL = ["original", "musica", "silencio"];
-export const MUSICAS_REEL = ["gancho_urbano", "latino_alegre", "positivo", "emotivo", "humor", "gaita"];
+export const MUSICAS_REEL = ["gancho_urbano", "latino_alegre", "positivo", "emotivo", "humor", "gaita", "navidad"];
 
 // capas del video animado: base (logo + sombras de lectura), una capa por escena (texto grande, una palabra resaltada) y cierre de marca.
 // Zona segura: nada en los 250 px de arriba ni en los 420 de abajo (interfaz de IG/TikTok).

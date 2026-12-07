@@ -1,0 +1,39 @@
+{
+  "plantilla": "animado",
+  "busqueda": [
+    "commons:Noche de las velitas Colombia",
+    "commons:Día de las velitas Colombia",
+    "many small tea light candles burning at night outdoors"
+  ],
+  "escenas": [
+    {
+      "texto": "Esta noche Colombia enciende las velitas",
+      "resalta": "velitas"
+    },
+    {
+      "texto": "Una luz por cada uno que está lejos",
+      "resalta": "lejos"
+    },
+    {
+      "texto": "Que también llegue tu cariño a casa",
+      "resalta": "cariño"
+    }
+  ],
+  "duracion": 11,
+  "musica": "emotivo",
+  "remate": "Así de cerca estás, con VezMoney",
+  "caption": "Esta noche Colombia enciende las velitas 🕯️\nUna luz por cada uno que está lejos. Cuéntanos: ¿por quién enciendes la tuya?\nCotiza y envía en vezmoney.com 💙",
+  "hashtags": [
+    "#VezMoney",
+    "#Navidad",
+    "#MigrantesEnChile",
+    "#FamiliaALaDistancia",
+    "#EnviarDinero",
+    "#NocheDeVelitas",
+    "#ColombianosEnChile"
+  ],
+  "fecha_publicacion": "2026-12-07",
+  "_idea": "2026-12-07-velitas",
+  "_letra": "A",
+  "_titulo": "Noche de velitas (Colombia)"
+}

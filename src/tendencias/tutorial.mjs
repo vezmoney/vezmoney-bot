@@ -11,11 +11,11 @@ import { pathToFileURL } from "node:url";
 import { chromium } from "playwright";
 import { capturarCotizador, DESTINOS, CLIP } from "./tutorial-captura.mjs";
 import { flag } from "../common.mjs";
+import { pista } from "./musica.mjs";
 
 const run = (cmd, args) => { const r = spawnSync(cmd, args, { encoding: "utf8", maxBuffer: 50 * 1024 * 1024 }); if (r.status) throw new Error(`${cmd} falló: ${(r.stderr || "").split("\n").slice(-8).join(" | ")}`); return r.stdout.trim(); };
 const EMOJI = /[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}\u{FE0F}\u{200D}]/gu;
 const esc = (t) => String(t ?? "").replace(EMOJI, "").replace(/\s+/g, " ").trim().replace(/&/g, "&amp;").replace(/</g, "&lt;");
-const pista = (cat, id) => { const n = 1 + ([...id].reduce((a, c) => a + c.charCodeAt(0), 0) % 2), f = `assets/musica/${cat}_${n}.mp3`; return fs.existsSync(f) ? f : null; };
 const FPS = 30;
 export const PASOS_REALES = ["Crea tu cuenta y verifica el código en tu correo", "Elige el país y agrega los datos de quien recibe", "Transfiere a nuestra cuenta bancaria y adjunta el comprobante"];
 const NOMBRE_PAIS = { "Perú": "Perú", "Colombia": "Colombia", "Venezuela": "Venezuela", "Argentina": "Argentina", "Ecuador": "Ecuador", "Estados Unidos": "Estados Unidos" };
@@ -151,7 +151,7 @@ export async function crearTutorial(pieza, id) {
   } finally { await b.close(); }
   // audio: música propia a bajo volumen + efectos de sonido en su momento
   const version = Date.now().toString(36), archivo = path.join(dir, `${id}_${version}.mp4`), miniatura = path.join(dir, `${id}_${version}.jpg`);
-  const musica = pista(pieza.musica || "positivo", id), D = g.duracion;
+  const musica = pista(pieza.musica || "positivo", id, pieza.pista), D = g.duracion;
   const entradas = ["-framerate", String(FPS), "-i", `${frames}/%04d.jpg`]; let fc = "", mix = [], idx = 1;
   if (musica) { entradas.push("-stream_loop", "-1", "-i", musica); fc += `[${idx}:a]atrim=0:${D},volume=0.32,afade=t=in:d=0.5,afade=t=out:st=${(D - 1.4).toFixed(2)}:d=1.4[m]`; mix.push("[m]"); idx++; }
   for (const [nom, t, vol] of g.sfx) { const f = `assets/sfx/${nom}.wav`; if (!fs.existsSync(f)) continue; entradas.push("-i", f); fc += `${fc ? ";" : ""}[${idx}:a]adelay=${Math.round(t * 1000)}|${Math.round(t * 1000)},volume=${vol}[s${idx}]`; mix.push(`[s${idx}]`); idx++; }

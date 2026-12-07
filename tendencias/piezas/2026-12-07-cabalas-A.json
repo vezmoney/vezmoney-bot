@@ -1,0 +1,39 @@
+{
+  "plantilla": "animado",
+  "busqueda": [
+    "woman running with suitcase happy",
+    "hands picking green grapes bowl table",
+    "friends toasting new year night"
+  ],
+  "escenas": [
+    {
+      "texto": "Maleta en mano para viajar el próximo año",
+      "resalta": "Maleta"
+    },
+    {
+      "texto": "Doce uvas y un deseo por cada mes",
+      "resalta": "uvas"
+    },
+    {
+      "texto": "Y el deseo más lindo: los tuyos bien",
+      "resalta": "tuyos"
+    }
+  ],
+  "duracion": 11,
+  "musica": "latino_alegre",
+  "remate": "Que tu cariño sí viaje, con VezMoney",
+  "caption": "¿La maleta, las uvas o la ropa amarilla? 🍇🧳\nCada quien con su cábala, y el deseo más lindo es el mismo: que los tuyos estén bien.\nCuéntanos cuál es la tuya.\nCotiza y envía en vezmoney.com 💙",
+  "hashtags": [
+    "#VezMoney",
+    "#Navidad",
+    "#MigrantesEnChile",
+    "#FamiliaALaDistancia",
+    "#EnviarDinero",
+    "#AñoNuevo",
+    "#Cabalas"
+  ],
+  "fecha_publicacion": "2026-12-29",
+  "_idea": "2026-12-07-cabalas",
+  "_letra": "A",
+  "_titulo": "Cábalas de Año Nuevo"
+}

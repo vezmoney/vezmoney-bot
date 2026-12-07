@@ -1,0 +1,39 @@
+{
+  "plantilla": "animado",
+  "busqueda": [
+    "commons:panetón",
+    "pouring hot chocolate into mug close up",
+    "family christmas table smiling"
+  ],
+  "escenas": [
+    {
+      "texto": "En Perú no hay Navidad sin panetón",
+      "resalta": "panetón"
+    },
+    {
+      "texto": "Y la chocolatada junta a todos",
+      "resalta": "chocolatada"
+    },
+    {
+      "texto": "Tú también puedes estar en esa mesa",
+      "resalta": "mesa"
+    }
+  ],
+  "duracion": 11,
+  "musica": "latino_alegre",
+  "remate": "Así de fácil envías con VezMoney",
+  "caption": "En Perú no hay Navidad sin panetón y chocolatada ☕\nAunque estés lejos, puedes estar en esa mesa.\n¿Panetón con fruta confitada o con chispas?\nCotiza y envía en vezmoney.com 💙",
+  "hashtags": [
+    "#VezMoney",
+    "#Navidad",
+    "#MigrantesEnChile",
+    "#FamiliaALaDistancia",
+    "#EnviarDinero",
+    "#Panetón",
+    "#PeruanosEnChile"
+  ],
+  "fecha_publicacion": "2026-12-19",
+  "_idea": "2026-12-07-paneton",
+  "_letra": "A",
+  "_titulo": "Navidad con panetón (Perú)"
+}

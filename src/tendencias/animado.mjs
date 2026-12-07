@@ -8,9 +8,9 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { renderPng, closeBrowser } from "../render.mjs";
 import { overlaysAnimado } from "./disenos.mjs";
+import { pista } from "./musica.mjs";
 
 const run = (cmd, args) => { const r = spawnSync(cmd, args, { encoding: "utf8", maxBuffer: 50 * 1024 * 1024 }); if (r.status) throw new Error(`${cmd} falló: ${(r.stderr || "").split("\n").slice(-8).join(" | ")}`); return r.stdout.trim(); };
-const pista = (cat, id) => { const n = 1 + ([...id].reduce((a, c) => a + c.charCodeAt(0), 0) % 2), f = `assets/musica/${cat}_${n}.mp3`; return fs.existsSync(f) ? f : null; };
 const { PEXELS_API_KEY, PIXABAY_API_KEY } = process.env;
 
 async function json(url, headers) { const r = await fetch(url, { headers }); if (!r.ok) throw new Error(`${new URL(url).hostname} respondió ${r.status}`); return r.json(); }
@@ -101,7 +101,7 @@ export async function crearAnimado(pieza, id) {
   const idx = (n) => N + n; // índices de las entradas de imagen (después de los clips)
   const imgs = [base, ...esc, fin];
   for (const p of imgs) entradas.push("-loop", "1", "-t", String(D), "-i", p);
-  let musica = pieza.musica ? pista(pieza.musica, id) : pista("positivo", id);
+  let musica = pista(pieza.musica || "positivo", id, pieza.pista);
   if (musica) entradas.push("-stream_loop", "-1", "-i", musica);
 
   let fc = seg.join(";") + ";" + seg.map((_, k) => `[s${k}]`).join("") + `concat=n=${N}:v=1:a=0,noise=alls=6:allf=t[bg];[bg][${idx(0)}:v]overlay=0:0[v0]`;
