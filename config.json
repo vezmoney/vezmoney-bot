@@ -321,8 +321,8 @@
     "desde": "2026-11-07"
   },
   "navidad": {
-    "_nota": "Temporada Navidad/fin de año (réplica de SET, 6-dic-2026): historias del primer, medio y último horario + feed de las 10:00 + saludos 24 y 31 (src/navidad.mjs). activa:false hasta el visto bueno. posts:false = solo historias.",
-    "activa": false,
+    "_nota": "Temporada Navidad/fin de año (réplica de SET, 6-dic-2026): historias del primer, medio y último horario + feed de las 10:00 + saludos 24 y 31 (src/navidad.mjs). Activada el 7-dic con visto bueno. posts:false = solo historias.",
+    "activa": true,
     "desde": "2026-12-07",
     "hasta": "2026-12-31",
     "historias": true,
