@@ -7,8 +7,8 @@ import { baseTxt } from "../common.mjs";
 
 const AZ = C.azul, AZ2 = C.vez, ROS = C.rosa, ORO = "#F5C45E", ROJO = "#E0302B";
 export const TEMAS = {
-  azul: { fondo: `radial-gradient(900px 700px at 85% 8%,#0A38B8 0,transparent 62%),linear-gradient(180deg,${AZ},${AZ2} 70%,#0A2A9A)`, veil: "0,28,112", base: AZ, cta: { bg: ROS, color: "#fff", arrow: "#fff" } },
-  verde: { fondo: "radial-gradient(900px 700px at 85% 8%,#1B8A5A 0,transparent 62%),linear-gradient(180deg,#0A4F34,#0E6B45 70%,#0A4A31)", veil: "8,70,46", base: "#0A4F34", cta: { bg: ROS, color: "#fff", arrow: "#fff" } },
+  azul: { fondo: `radial-gradient(900px 700px at 85% 8%,#0A38B8 0,transparent 62%),linear-gradient(180deg,${AZ},${AZ2} 70%,#0A2A9A)`, veil: "0,28,112", base: AZ, cta: { bg: ROS, color: "#fff", arrow: AZ } },
+  verde: { fondo: "radial-gradient(900px 700px at 85% 8%,#1B8A5A 0,transparent 62%),linear-gradient(180deg,#0A4F34,#0E6B45 70%,#0A4A31)", veil: "8,70,46", base: "#0A4F34", cta: { bg: ROS, color: "#fff", arrow: AZ } },
   rojo: { fondo: "radial-gradient(900px 700px at 85% 8%,#E2414A 0,transparent 62%),linear-gradient(180deg,#8E1B25,#C0262F 70%,#7C1620)", veil: "142,27,37", base: "#8E1B25", cta: { bg: "#fff", color: AZ, arrow: ROS } },
 };
 const tm = (t) => TEMAS[t] ?? TEMAS.azul;
@@ -27,7 +27,9 @@ const calendario = (x, y, tope, n, etiqueta = "días para Navidad", dorado = fal
 
 // ── piezas de la tasa ─────────────────────────────────────────────────────
 const noche = (t) => A(`inset:0;background:${tm(t).fondo}`);
-const veloFoto = (h, t) => A(`left:0;right:0;bottom:0;height:${h}px;background:linear-gradient(180deg,rgba(${tm(t).veil},0),rgba(${tm(t).veil},.84) 38%,${tm(t).base} 80%)`);
+// velo inferior para el texto + sombra superior para que el logo blanco se lea sobre fotos claras (fuegos, bengalas)
+const veloFoto = (h, t) => A("left:0;right:0;top:0;height:420px;background:linear-gradient(180deg,rgba(0,0,25,.68),rgba(0,0,25,.42) 45%,rgba(0,0,25,0))") +
+  A(`left:0;right:0;bottom:0;height:${h}px;background:linear-gradient(180deg,rgba(${tm(t).veil},0),rgba(${tm(t).veil},.84) 38%,${tm(t).base} 80%)`);
 const chip = (d) => `<div style="display:inline-flex;align-items:center;gap:14px;background:#fff;color:${AZ};border-radius:999px;padding:12px 28px 12px 18px;font-weight:800;font-size:28px">${pair(d.cor, 42, "#fff", ROS)}<span>Tasa de las ${d.hh}</span></div>`;
 const bloqueTasa = (d, top, { size = 170, extra = true } = {}) => { const t = rt(d.cor, d.cur), c = d.cor, a = c.amounts[2]; return A(`left:60px;right:60px;top:${top}px;color:#fff`, `${chip(d)}<div style="font-weight:900;letter-spacing:-.05em;line-height:1;font-size:${fit(t, 880, 0.6, size)}px;margin-top:20px">${t}<span style="font-size:.26em;letter-spacing:0;margin-left:12px">${c.unit}</span></div><div style="font-weight:600;font-size:32px;margin-top:6px;color:rgba(255,255,255,.82)">por cada ${baseTxt(c)} ${c.fromUnit}</div>${extra ? `<div style="font-weight:700;font-size:34px;margin-top:14px">Con ${money(c, a)} tu contacto recibe <span style="color:${ORO}">${conv(d, a)} ${c.unit}</span></div>` : ""}`); };
 const tabla = (d, st, montos) => { const c = d.cor, m = montos ?? [c.amounts[1], c.amounts[2]]; return A(st, `<div style="background:#fff;border-radius:26px;padding:12px 30px;box-shadow:0 16px 36px rgba(0,0,40,.3)">${m.map((a, i) => `<div style="display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:34px;color:${AZ};padding:16px 0;${i ? "border-top:2px dashed #D8DDE8" : ""}"><span>${money(c, a)}</span><span style="color:${ROS}">${conv(d, a)} ${c.unit}</span></div>`).join("")}</div>`); };
