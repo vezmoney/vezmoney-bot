@@ -1,0 +1,2476 @@
+[
+  {
+    "id": "2026-12-09-1",
+    "fecha": "2026-12-09",
+    "titulo": "Consulado móvil venezolano en Chile: lleva todo listo",
+    "tipo": "noticia",
+    "publico": "Venezolanos en Chile",
+    "senal": {
+      "texto": "Consulado móvil de Venezuela en Chile del 8 al 22 de diciembre",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Muchos venezolanos en Chile andan con trámites y papeles estos días.",
+    "gancho_envio": "Así como llevas tus documentos listos, enviar es fácil con los datos a mano.",
+    "publicar_el": "2026-12-10",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "person organizing documents folder desk",
+        "people waiting in line outdoors"
+      ],
+      "escenas": [
+        {
+          "texto": "Trámites en diciembre: lleva todo listo",
+          "resalta": "listo"
+        },
+        {
+          "texto": "Documentos ordenados, cero estrés",
+          "resalta": "ordenados"
+        },
+        {
+          "texto": "Con tus datos listos, enviar a casa es fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 11,
+      "musica": "positivo",
+      "remate": "Cotiza y envía a casa con calma",
+      "caption": "Si estás en tus trámites de fin de año, ve con todo ordenado 📄\nLo mismo vale para enviar a casa: con los datos listos, es fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#VenezolanosEnChile",
+        "#Remesas",
+        "#MigrantesEnChile",
+        "#Tramites",
+        "#EnviarDinero",
+        "#Venezuela"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "s15.jpg",
+      "titulo": "Antes de enviar, ten esto a mano",
+      "pasos": [
+        "Nombre completo de quien recibe",
+        "País y forma de recepción",
+        "Cotiza y revisa antes de confirmar"
+      ],
+      "remate": "Listo para enviar a casa",
+      "musica": "positivo",
+      "caption": "Tres cosas a mano y tu envío sale ordenado ✅\nGuárdalo para cuando lo necesites.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Remesas",
+        "#EnviarDinero",
+        "#MigrantesEnChile",
+        "#Venezolanos",
+        "#Peruanos",
+        "#Colombianos"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-2",
+    "fecha": "2026-12-09",
+    "titulo": "Llueve en pleno diciembre en Santiago",
+    "tipo": "tendencia",
+    "publico": "Migrantes en Chile",
+    "senal": {
+      "texto": "Lluvias y tormentas en diciembre en la zona central de Chile",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Todos se sorprenden con la lluvia en verano y quieren comentarlo.",
+    "gancho_envio": "Así de cómodo es enviar a casa sin mojarte.",
+    "publicar_el": "2026-12-10",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "rain city street umbrellas",
+        "person using phone at home window rain"
+      ],
+      "escenas": [
+        {
+          "texto": "Llueve en pleno diciembre en Santiago",
+          "resalta": "Llueve"
+        },
+        {
+          "texto": "Paraguas afuera, celular adentro",
+          "resalta": "celular"
+        },
+        {
+          "texto": "Así de cómodo es enviar a casa",
+          "resalta": "cómodo"
+        }
+      ],
+      "duracion": 10,
+      "musica": "humor",
+      "remate": "Envía desde donde estés",
+      "caption": "¿Lluvia en diciembre? Nadie lo vio venir ☔\nTú resuelve desde casa: enviar a los tuyos es cómodo.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Santiago",
+        "#LluviaEnDiciembre",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#EnviarDinero"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "hot coffee cup window rain",
+        "family video call phone"
+      ],
+      "escenas": [
+        {
+          "texto": "Día de lluvia, café y llamada a casa",
+          "resalta": "llamada"
+        },
+        {
+          "texto": "Hoy toca acordarse de los tuyos",
+          "resalta": "tuyos"
+        },
+        {
+          "texto": "Un envío fácil también acompaña",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 11,
+      "musica": "emotivo",
+      "remate": "La familia primero",
+      "caption": "Cuando llueve, apetece estar cerca de los tuyos ☕\nUna llamada y un envío fácil acompañan.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Familia",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#Lluvia",
+        "#EnviarDinero",
+        "#Latinos"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-3",
+    "fecha": "2026-12-09",
+    "titulo": "De Chile a Colombia: una canción y un envío",
+    "tipo": "tendencia",
+    "publico": "Colombianos en Chile",
+    "senal": {
+      "texto": "Un artista chileno y uno colombiano lanzan canción juntos",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Chile y Colombia se juntan en la música y los colombianos en Chile lo sienten propio.",
+    "gancho_envio": "Así de directo va tu envío de Chile a Colombia.",
+    "pieza_a": {
+      "plantilla": "tutorial",
+      "tipo": "cotizar",
+      "destino": "Colombia",
+      "titulo": "De Chile a Colombia, así se cotiza",
+      "remate": "Cotiza tu envío a Colombia",
+      "musica": "latino_alegre",
+      "caption": "Chile y Colombia se juntan en una canción 🎶 y también en un envío.\nMira cómo cotizar paso a paso.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Colombia",
+        "#Chile",
+        "#ColombianosEnChile",
+        "#Remesas",
+        "#EnviarDinero",
+        "#Musica"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "airplane wing clouds",
+        "coffee farm green hills"
+      ],
+      "escenas": [
+        {
+          "texto": "Chile y Colombia se juntan en una canción",
+          "resalta": "canción"
+        },
+        {
+          "texto": "Y también en un envío fácil",
+          "resalta": "fácil"
+        },
+        {
+          "texto": "De Chile a Colombia, cotiza hoy",
+          "resalta": "cotiza"
+        }
+      ],
+      "duracion": 10,
+      "musica": "gancho_urbano",
+      "remate": "Cerca de Colombia, aunque estés lejos",
+      "caption": "Cuando dos países se juntan, suena bien 🎧\nY enviar de Chile a Colombia también es fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Colombia",
+        "#Chile",
+        "#ColombianosEnChile",
+        "#MusicaLatina",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-4",
+    "fecha": "2026-12-09",
+    "titulo": "Vevo se despide: ¿cuál era tu videoclip?",
+    "tipo": "tendencia",
+    "publico": "Migrantes jóvenes y adultos",
+    "senal": {
+      "texto": "Vevo cerrará a inicios de 2027 tras 17 años",
+      "pais": "CO",
+      "url": ""
+    },
+    "porque": "Despierta nostalgia compartida de los videoclips de la adolescencia.",
+    "gancho_envio": "Lo que importa no se apaga: la familia primero.",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "old television retro screen",
+        "teenagers listening music headphones"
+      ],
+      "escenas": [
+        {
+          "texto": "Vevo cierra en 2027: ¿cuál era tu video?",
+          "resalta": "Vevo"
+        },
+        {
+          "texto": "Esos videoclips eran la banda sonora de casa",
+          "resalta": "banda"
+        },
+        {
+          "texto": "Lo que importa se queda: la familia primero",
+          "resalta": "familia"
+        }
+      ],
+      "duracion": 12,
+      "musica": "emotivo",
+      "remate": "La familia primero",
+      "caption": "Se acaba una era 📺 ¿Cuál era tu videoclip favorito? Cuéntanos.\nLo que importa siempre se queda: la familia.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Vevo",
+        "#Nostalgia",
+        "#Videoclips",
+        "#Latinos",
+        "#MigrantesEnChile",
+        "#Remesas"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "person singing hairbrush karaoke",
+        "friends dancing living room"
+      ],
+      "escenas": [
+        {
+          "texto": "Todos cantábamos los videoclips en la sala",
+          "resalta": "cantábamos"
+        },
+        {
+          "texto": "Pasarla bien con los tuyos no pasa de moda",
+          "resalta": "tuyos"
+        },
+        {
+          "texto": "Y hoy, enviar a casa es así de fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 12,
+      "musica": "humor",
+      "remate": "Cotiza tu envío cuando quieras",
+      "caption": "¿Quién cantaba frente al espejo con el cepillo de micrófono? 🎤\nLo que no pasa de moda: acordarte de los tuyos.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Nostalgia",
+        "#Humor",
+        "#Latinos",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#Recuerdos"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-5",
+    "fecha": "2026-12-09",
+    "titulo": "Tomás Rincón se despide de la Vinotinto",
+    "tipo": "noticia",
+    "publico": "Venezolanos en Chile, Perú y Colombia",
+    "senal": {
+      "texto": "Venezuela organiza partido de despedida para Tomás Rincón",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Es un ícono del fútbol venezolano y emociona a toda la diáspora.",
+    "gancho_envio": "Los de lejos también acompañan, con un envío fácil.",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "commons:Tomás Rincón"
+      ],
+      "escenas": [
+        {
+          "texto": "Tomás Rincón se despide de la Vinotinto",
+          "resalta": "despide"
+        },
+        {
+          "texto": "Años defendiendo a Venezuela",
+          "resalta": "Venezuela"
+        },
+        {
+          "texto": "Los de lejos también acompañan con un envío",
+          "resalta": "acompañan"
+        }
+      ],
+      "duracion": 11,
+      "musica": "emotivo",
+      "remate": "Acompaña a casa, aunque estés lejos",
+      "caption": "Se despide un grande de la Vinotinto 💛💙❤️ Gracias por tanto.\nQuienes estamos lejos también acompañamos a casa.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Vinotinto",
+        "#Venezuela",
+        "#VenezolanosEnChile",
+        "#Futbol",
+        "#Remesas"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "friends watching soccer tv living room",
+        "soccer ball grass stadium"
+      ],
+      "escenas": [
+        {
+          "texto": "La Vinotinto une a Venezuela entera",
+          "resalta": "une"
+        },
+        {
+          "texto": "Y a los que estamos lejos también",
+          "resalta": "lejos"
+        },
+        {
+          "texto": "Acompaña a casa con un envío fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "gancho_urbano",
+      "remate": "Cerca de casa, aunque estés lejos",
+      "caption": "El fútbol nos junta, esté donde esté cada quien ⚽\nY enviar a casa también es fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Vinotinto",
+        "#Futbol",
+        "#VenezolanosEnPeru",
+        "#VenezolanosEnColombia",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-6",
+    "fecha": "2026-12-09",
+    "titulo": "¿Tu familia está en Venezuela? Así se cotiza",
+    "tipo": "evergreen",
+    "publico": "Venezolanos en Chile",
+    "senal": {
+      "texto": "Diciembre: temporada de más envíos a casa",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "En Navidad muchos venezolanos quieren enviar a su familia y no saben por dónde empezar.",
+    "gancho_envio": "Así de fácil es cotizar tu envío a Venezuela antes de confirmar.",
+    "pieza_a": {
+      "plantilla": "tutorial",
+      "tipo": "cotizar",
+      "destino": "Venezuela",
+      "titulo": "¿Tu familia está en Venezuela? Cotiza así",
+      "remate": "Cotiza tu envío a Venezuela",
+      "musica": "latino_alegre",
+      "caption": "Para tu gente en Venezuela, estos son los pasos 🇻🇪\nCotiza y revisa antes de confirmar.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Venezuela",
+        "#VenezolanosEnChile",
+        "#Remesas",
+        "#EnviarDinero",
+        "#Navidad"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "av_tepui.jpg",
+      "titulo": "Enviar a Venezuela en 3 pasos",
+      "pasos": [
+        "Cotiza en vezmoney.com",
+        "Agrega los datos de quien recibe",
+        "Revisa y confirma tu envío"
+      ],
+      "remate": "De Chile a Venezuela, fácil",
+      "musica": "positivo",
+      "caption": "Tres pasos y tu envío a Venezuela va en camino ✅\nGuárdalo para tu próxima vez.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Venezuela",
+        "#Remesas",
+        "#VenezolanosEnChile",
+        "#Tutorial",
+        "#EnviarDinero",
+        "#Navidad"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-7",
+    "fecha": "2026-12-09",
+    "titulo": "¿Tu familia está en Perú? Así se cotiza",
+    "tipo": "evergreen",
+    "publico": "Peruanos en Chile",
+    "senal": {
+      "texto": "Feriados de diciembre en Perú y temporada navideña",
+      "pais": "PE",
+      "url": ""
+    },
+    "porque": "Los peruanos en Chile quieren acompañar a su familia estas fiestas.",
+    "gancho_envio": "Cerca de tu tierra, con un envío fácil.",
+    "pieza_a": {
+      "plantilla": "tutorial",
+      "tipo": "cotizar",
+      "destino": "Perú",
+      "titulo": "De Chile a Perú, cotiza así",
+      "remate": "Cotiza tu envío a Perú",
+      "musica": "latino_alegre",
+      "caption": "Para tu familia en Perú, así de simple 🇵🇪\nCotiza y revisa antes de confirmar.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Peru",
+        "#PeruanosEnChile",
+        "#Remesas",
+        "#EnviarDinero",
+        "#Navidad"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "commons:Cusco"
+      ],
+      "escenas": [
+        {
+          "texto": "Perú se extraña más en diciembre",
+          "resalta": "extraña"
+        },
+        {
+          "texto": "Un envío fácil acorta la distancia",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 9,
+      "musica": "emotivo",
+      "remate": "Cerca de Perú, aunque estés lejos",
+      "caption": "Hay lugares que se extrañan más en fiestas 💛\nUn envío fácil acorta la distancia.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Peru",
+        "#PeruanosEnChile",
+        "#Nostalgia",
+        "#Remesas",
+        "#Navidad"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-8",
+    "fecha": "2026-12-09",
+    "titulo": "Los tacos de diciembre: mall repleto y filas",
+    "tipo": "tendencia",
+    "publico": "Migrantes en Chile",
+    "senal": {
+      "texto": "Diciembre: compras navideñas y tráfico en las ciudades",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Todos viven los tacos y las filas de diciembre y se identifican.",
+    "gancho_envio": "Así de rápido y cómodo es enviar desde el celular, sin filas.",
+    "publicar_el": "2026-12-12",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "traffic jam city cars",
+        "person relaxing phone sofa"
+      ],
+      "escenas": [
+        {
+          "texto": "Diciembre: tacos, filas y mall repleto",
+          "resalta": "tacos"
+        },
+        {
+          "texto": "Y tú sin moverte del sofá",
+          "resalta": "sofá"
+        },
+        {
+          "texto": "Así de rápido y cómodo es enviar a casa",
+          "resalta": "rápido"
+        }
+      ],
+      "duracion": 11,
+      "musica": "humor",
+      "remate": "Sin filas, desde tu celular",
+      "caption": "Tacos, filas y mall lleno: diciembre en su máxima expresión 🚗\nEnviar a casa no tiene por qué ser así.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Diciembre",
+        "#Humor",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#EnviarDinero"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "s11.jpg",
+      "titulo": "Cero filas: envías desde tu celular",
+      "pasos": [
+        "Entra a vezmoney.com",
+        "Cotiza tu envío",
+        "Revisa y confirma"
+      ],
+      "remate": "Sin salir de casa",
+      "musica": "positivo",
+      "caption": "Compras desde el sofá y envías desde el celular 🛋️\nTres pasos y listo.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Remesas",
+        "#EnviarDinero",
+        "#MigrantesEnChile",
+        "#Tutorial",
+        "#Diciembre"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-9",
+    "fecha": "2026-12-09",
+    "titulo": "Panetón con chocolatada: la Navidad peruana",
+    "tipo": "fecha",
+    "publico": "Peruanos en Chile",
+    "senal": {
+      "texto": "Chocolatadas y panetón en la temporada navideña peruana",
+      "pais": "PE",
+      "url": ""
+    },
+    "porque": "Es una tradición querida que los peruanos lejos de casa extrañan.",
+    "gancho_envio": "El panetón se comparte y el cariño también: se acompaña con un envío.",
+    "publicar_el": "2026-12-14",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "hot chocolate pouring cups",
+        "panettone christmas table"
+      ],
+      "escenas": [
+        {
+          "texto": "Panetón con chocolatada: Navidad peruana",
+          "resalta": "Panetón"
+        },
+        {
+          "texto": "Se comparte entre todos",
+          "resalta": "comparte"
+        },
+        {
+          "texto": "Y a los de lejos los acompañas con un envío",
+          "resalta": "acompañas"
+        }
+      ],
+      "duracion": 11,
+      "musica": "latino_alegre",
+      "remate": "Comparte el cariño con tu familia",
+      "caption": "Panetón con chocolatada: así sabe la Navidad en Perú 🎄\nSi estás lejos, acompañas a los tuyos con un envío.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Peru",
+        "#PeruanosEnChile",
+        "#Navidad",
+        "#Paneton",
+        "#Remesas"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "person eating cake kitchen",
+        "family christmas dinner table"
+      ],
+      "escenas": [
+        {
+          "texto": "¿Panetón con chocolate o con café?",
+          "resalta": "café"
+        },
+        {
+          "texto": "Cada familia tiene su manera",
+          "resalta": "manera"
+        },
+        {
+          "texto": "Y enviar a casa tiene una: fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "humor",
+      "remate": "Cotiza tu envío cuando quieras",
+      "caption": "Debate peruano de diciembre: ¿con chocolate o con café? 🍫☕\nCuéntanos en comentarios.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Peru",
+        "#Paneton",
+        "#Navidad",
+        "#Humor",
+        "#PeruanosEnChile",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-10",
+    "fecha": "2026-12-09",
+    "titulo": "Domingo de ceviche en Chile: sabe a casa",
+    "tipo": "evergreen",
+    "publico": "Peruanos en Chile",
+    "senal": {
+      "texto": "Gastronomía peruana presente en Chile",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "La comida es la nostalgia más fuerte del migrante.",
+    "gancho_envio": "Enviar a casa también tiene receta: fácil y con orden.",
+    "publicar_el": "2026-12-13",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "lime squeezing fish ceviche",
+        "friends cooking kitchen"
+      ],
+      "escenas": [
+        {
+          "texto": "El ceviche en Chile sabe a casa",
+          "resalta": "casa"
+        },
+        {
+          "texto": "Limón, ají, cebolla y buena compañía",
+          "resalta": "compañía"
+        },
+        {
+          "texto": "Y enviar a casa es fácil, sin receta",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 11,
+      "musica": "latino_alegre",
+      "remate": "Cotiza tu envío con calma",
+      "caption": "Un ceviche y ya estás en casa 🍋\nY con tu familia, lo importante es estar cerca.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Ceviche",
+        "#PeruanosEnChile",
+        "#ComidaPeruana",
+        "#Remesas",
+        "#Domingo"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "ln_ceviche.jpg",
+      "titulo": "Receta de envío: 3 ingredientes",
+      "pasos": [
+        "Cotiza tu envío en vezmoney.com",
+        "Agrega los datos de quien recibe",
+        "Revisa, confirma y disfruta"
+      ],
+      "remate": "Envío listo, mesa tranquila",
+      "musica": "positivo",
+      "caption": "Ceviche con tres ingredientes y envío con tres pasos 😄\nGuárdalo.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Ceviche",
+        "#Tutorial",
+        "#Remesas",
+        "#PeruanosEnChile",
+        "#EnviarDinero"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-11",
+    "fecha": "2026-12-09",
+    "titulo": "Lista de pendientes antes de que acabe el año",
+    "tipo": "evergreen",
+    "publico": "Migrantes en general",
+    "senal": {
+      "texto": "Cierre de año y fiestas",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Todos hacen la lista de pendientes de diciembre y se identifican.",
+    "gancho_envio": "Enviar a casa es lo más fácil de la lista.",
+    "publicar_el": "2026-12-15",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "checklist notebook pen",
+        "woman writing list coffee"
+      ],
+      "escenas": [
+        {
+          "texto": "Lista de pendientes antes de que acabe el año",
+          "resalta": "pendientes"
+        },
+        {
+          "texto": "Pagar, ordenar, llamar a mamá",
+          "resalta": "mamá"
+        },
+        {
+          "texto": "Y enviar a casa: lo más fácil de la lista",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 12,
+      "musica": "positivo",
+      "remate": "Tacha este pendiente hoy",
+      "caption": "Diciembre y la lista que no termina ✍️\nUno que sí sale fácil: enviar a tu familia.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Diciembre",
+        "#FinDeAño",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#EnviarDinero"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "alarm clock bedside",
+        "woman checking phone reminder"
+      ],
+      "escenas": [
+        {
+          "texto": "Recordatorio de diciembre: llamar a casa",
+          "resalta": "llamar"
+        },
+        {
+          "texto": "Un envío con cariño se agradece",
+          "resalta": "cariño"
+        },
+        {
+          "texto": "Cotizar es fácil, hazlo hoy",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "emotivo",
+      "remate": "La familia primero",
+      "caption": "Pon la alarma para lo importante ⏰\nUna llamada y un envío con cariño.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Familia",
+        "#Diciembre",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#EnviarDinero"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-12",
+    "fecha": "2026-12-09",
+    "titulo": "¿Tu familia está en Colombia? Así se cotiza",
+    "tipo": "evergreen",
+    "publico": "Colombianos en Chile y sus familias",
+    "senal": {
+      "texto": "Diciembre: más envíos a casa por Navidad y la novena",
+      "pais": "CO",
+      "url": ""
+    },
+    "porque": "Quien tiene a la familia en Colombia quiere ver cómo cotizar antes de la novena y la Navidad.",
+    "gancho_envio": "Así de fácil es cotizar tu envío a Colombia antes de confirmar.",
+    "publicar_el": "2026-12-10",
+    "pieza_a": {
+      "plantilla": "tutorial",
+      "tipo": "cotizar",
+      "destino": "Colombia",
+      "titulo": "¿Tu familia está en Colombia? Cotiza así",
+      "remate": "Cotiza tu envío en vezmoney.com",
+      "musica": "latino_alegre",
+      "caption": "¿Tu familia está en Colombia? 🇨🇴 Mira lo fácil que es cotizar tu envío antes de confirmar.\nSin vueltas: pones el monto y ves lo que recibirá tu gente.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#EnviarDinero",
+        "#Colombia",
+        "#ColombianosEnChile",
+        "#Remesas",
+        "#Migrantes",
+        "#Navidad"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "person using smartphone at home",
+        "family video call kitchen"
+      ],
+      "escenas": [
+        {
+          "texto": "Tu familia en Colombia te espera",
+          "resalta": "Colombia"
+        },
+        {
+          "texto": "Abres el cotizador desde tu celular",
+          "resalta": "cotizador"
+        },
+        {
+          "texto": "Así de fácil es cotizar tu envío",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "latino_alegre",
+      "remate": "Cotiza y envía a Colombia",
+      "caption": "Tu familia en Colombia te espera y cotizar es fácil. 🇨🇴\nDesde el celular, sin complicarte.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Colombia",
+        "#EnviarDinero",
+        "#ColombianosEnChile",
+        "#Migrantes",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-13",
+    "fecha": "2026-12-09",
+    "titulo": "El dólar sube y baja: cotiza el día que envías",
+    "tipo": "noticia",
+    "publico": "Migrantes en Chile que envían dinero",
+    "senal": {
+      "texto": "El dólar en Chile completa cuatro semanas consecutivas de alzas",
+      "pais": "CL",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRDRnaXY2cUg1b0dTeVRSano5d0tVZktfWV9UWHZXUER2V2ZOc3NqYlpCYjgzNndpUzJIaEFnQkhobFMyNU56SUMxbV9XMlM4VGNUdmczSVdyWmJvclBuZnJocnFlYndENWk1aWdBQVEwT3BvT3JhWHVYZ3BtY19lUnJTWDhndzFkRVBQMS1XWmZiZjVJcS1DVU9GejZxZVNBd1hpcDZyTjVjQlhsSUdmTGgyM04?oc=5"
+    },
+    "porque": "Si el dólar se mueve, lo útil es mirar cuánto recibe tu familia el día que envías.",
+    "gancho_envio": "Así de claro: cotizas y ves el resumen antes de confirmar.",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "person checking phone outdoors city",
+        "hands holding smartphone close up"
+      ],
+      "escenas": [
+        {
+          "texto": "El dólar se mueve casi todas las semanas",
+          "resalta": "dólar"
+        },
+        {
+          "texto": "Por eso conviene mirar antes de confirmar",
+          "resalta": "mirar"
+        },
+        {
+          "texto": "Así de claro es cotizar con VezMoney",
+          "resalta": "claro"
+        }
+      ],
+      "duracion": 10,
+      "musica": "positivo",
+      "remate": "Cotiza el día que vas a enviar",
+      "caption": "El dólar se mueve y tu envío también lo nota. 📈\nCotiza el día que vas a enviar y revisa el resumen antes de confirmar.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Dolar",
+        "#Chile",
+        "#EnviarDinero",
+        "#Migrantes",
+        "#Remesas",
+        "#Finanzas"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "s08.jpg",
+      "titulo": "Cotiza el día que vas a enviar",
+      "pasos": [
+        "Cotiza tu envío en vezmoney.com",
+        "Revisa lo que recibirá tu familia",
+        "Confirma solo cuando todo esté claro"
+      ],
+      "remate": "Cotiza y envía en vezmoney.com",
+      "musica": "positivo",
+      "caption": "Tres pasos para enviar con la cabeza tranquila. 💙\nCotiza, revisa y confirma cuando todo esté claro.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#EnviarDinero",
+        "#Chile",
+        "#Migrantes",
+        "#Remesas",
+        "#TipsFinancieros"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-14",
+    "fecha": "2026-12-09",
+    "titulo": "Tiembla en Chile: ten tu plan y avisa que estás bien",
+    "tipo": "noticia",
+    "publico": "Migrantes en Chile y sus familias",
+    "senal": {
+      "texto": "Varios temblores se perciben esta semana en el norte y centro de Chile",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Muchos migrantes no tienen plan para un sismo y la familia en casa se preocupa.",
+    "gancho_envio": "Cuidar a los tuyos incluye avisar que estás bien; la familia primero.",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "emergency backpack flashlight",
+        "family hugging at home"
+      ],
+      "escenas": [
+        {
+          "texto": "En Chile tiembla seguido: ten tu plan listo",
+          "resalta": "plan"
+        },
+        {
+          "texto": "Celular cargado y un punto de encuentro",
+          "resalta": "encuentro"
+        },
+        {
+          "texto": "La familia primero, siempre",
+          "resalta": "familia"
+        }
+      ],
+      "duracion": 11,
+      "musica": "emotivo",
+      "remate": "Cuida a los tuyos, aquí y allá",
+      "caption": "En Chile tiembla seguido y estar preparado ayuda a tu tranquilidad. 💙\nCelular cargado, un punto de encuentro y avisar a tu familia que estás bien.\nCuídate y cuida a los tuyos. Cotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Chile",
+        "#Temblor",
+        "#Prevencion",
+        "#Migrantes",
+        "#FamiliaPrimero"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "s17.jpg",
+      "titulo": "Después de un temblor: avisa que estás bien",
+      "pasos": [
+        "Revisa que tú y los tuyos estén bien",
+        "Escribe a tu familia en casa",
+        "Ten tu celular cargado y a mano"
+      ],
+      "remate": "La familia primero",
+      "musica": "emotivo",
+      "caption": "Después de un temblor, lo primero es avisar. 💙\nUn mensaje corto tranquiliza a quien te espera en casa.\nCuida a los tuyos. Cotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Chile",
+        "#Temblor",
+        "#Prevencion",
+        "#Migrantes",
+        "#FamiliaPrimero"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-15",
+    "fecha": "2026-12-09",
+    "titulo": "La maleta de los encargos de Navidad",
+    "tipo": "evergreen",
+    "publico": "Migrantes que viajan a ver a su familia",
+    "senal": {
+      "texto": "Temporada de viajes a casa por Navidad y Año Nuevo",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Todo migrante que viaja en diciembre lleva una maleta llena de encargos.",
+    "gancho_envio": "Lo que no cabe en la maleta, se envía fácil.",
+    "publicar_el": "2026-12-12",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "packing suitcase at home",
+        "airport departure hall travelers"
+      ],
+      "escenas": [
+        {
+          "texto": "Viajar en Navidad: la maleta va llena de encargos",
+          "resalta": "encargos"
+        },
+        {
+          "texto": "Pero algo siempre se queda sin espacio",
+          "resalta": "espacio"
+        },
+        {
+          "texto": "Lo que no cabe en la maleta, se envía fácil",
+          "resalta": "envía"
+        }
+      ],
+      "duracion": 11,
+      "musica": "latino_alegre",
+      "remate": "Lo que no cabe, se envía fácil",
+      "caption": "La maleta de diciembre: encargos, regalos y cero espacio. 🧳\nLo que no cabe se acompaña con un envío fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Navidad",
+        "#Migrantes",
+        "#ViajeACasa",
+        "#EnviarDinero",
+        "#Maleta"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "traveler walking airport terminal",
+        "family reunion hug airport"
+      ],
+      "escenas": [
+        {
+          "texto": "Llegar a casa con las manos llenas",
+          "resalta": "manos"
+        },
+        {
+          "texto": "O con el abrazo y un envío ya hecho",
+          "resalta": "abrazo"
+        },
+        {
+          "texto": "Así de fácil es acompañar a los tuyos",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "emotivo",
+      "remate": "Acompaña a casa con un envío",
+      "caption": "Si no puedes viajar, tu cariño también llega. ✈️\nUn envío fácil acompaña a los tuyos en Navidad.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Navidad",
+        "#Migrantes",
+        "#FamiliaPrimero",
+        "#EnviarDinero",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-16",
+    "fecha": "2026-12-09",
+    "titulo": "La videollamada que se corta justo en el brindis",
+    "tipo": "evergreen",
+    "publico": "Migrantes y sus familias",
+    "senal": {
+      "texto": "Videollamadas familiares de fin de año",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Todos hemos vivido la videollamada que se congela en el mejor momento.",
+    "gancho_envio": "Lo que no se corta es el cariño; enviar a casa es fácil.",
+    "publicar_el": "2026-12-17",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "video call laughing family phone",
+        "person frustrated looking at phone"
+      ],
+      "escenas": [
+        {
+          "texto": "Videollamada de Navidad: se corta en el brindis",
+          "resalta": "brindis"
+        },
+        {
+          "texto": "Lo que no se corta es el cariño",
+          "resalta": "cariño"
+        },
+        {
+          "texto": "Y enviar a casa es fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "humor",
+      "remate": "El cariño no se corta",
+      "caption": "Todos tenemos esa videollamada: el wifi falla justo en el brindis. 😅\nPero el cariño llega igual, y un envío también.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Humor",
+        "#Navidad",
+        "#Migrantes",
+        "#Videollamada",
+        "#FamiliaPrimero",
+        "#EnviarDinero"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "s23.jpg",
+      "titulo": "Después de la videollamada, un envío fácil",
+      "pasos": [
+        "Cotiza tu envío en vezmoney.com",
+        "Revisa los datos de quien recibe",
+        "Confirma y avísales por la videollamada"
+      ],
+      "remate": "Cotiza y envía en vezmoney.com",
+      "musica": "positivo",
+      "caption": "Cuando cuelgas la videollamada, quedan ganas de abrazar. 💙\nUn envío fácil ayuda a que se sienta más cerca.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Navidad",
+        "#Migrantes",
+        "#Videollamada",
+        "#EnviarDinero",
+        "#FamiliaPrimero"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-17",
+    "fecha": "2026-12-09",
+    "titulo": "Bucaramanga es finalista: el fútbol colombiano se vive a distancia",
+    "tipo": "tendencia",
+    "publico": "Colombianos en Chile",
+    "senal": {
+      "texto": "Atlético Bucaramanga clasifica a la final de la Liga BetPlay",
+      "pais": "CO",
+      "url": ""
+    },
+    "porque": "Los colombianos en Chile siguen la liga en grupo y viven las finales a la distancia.",
+    "gancho_envio": "Aunque estés lejos, acompañas a casa con un envío fácil.",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "commons:Estadio Alfonso López Bucaramanga"
+      ],
+      "escenas": [
+        {
+          "texto": "Bucaramanga es finalista y se arma la fiesta",
+          "resalta": "finalista"
+        },
+        {
+          "texto": "Los colombianos en Chile también la viven",
+          "resalta": "Chile"
+        },
+        {
+          "texto": "Cerca de casa con un envío fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "gancho_urbano",
+      "remate": "Cerca de casa, aunque estés lejos",
+      "caption": "Bucaramanga está en la final de la Liga BetPlay y se siente desde lejos. ⚽🇨🇴\nAcompaña a los tuyos con un envío fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#LigaBetPlay",
+        "#Bucaramanga",
+        "#FutbolColombiano",
+        "#Colombia",
+        "#Migrantes"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "friends watching soccer on tv living room",
+        "excited fans celebrating at home"
+      ],
+      "escenas": [
+        {
+          "texto": "Finales: nervios, camiseta y gritos",
+          "resalta": "nervios"
+        },
+        {
+          "texto": "Se viven mejor en familia",
+          "resalta": "familia"
+        },
+        {
+          "texto": "Y si estás lejos, un envío acompaña",
+          "resalta": "acompaña"
+        }
+      ],
+      "duracion": 10,
+      "musica": "gancho_urbano",
+      "remate": "Un envío acompaña a la distancia",
+      "caption": "Finales de fútbol: nervios, camiseta y gritos. ⚽\nSi estás lejos de casa, un envío fácil acompaña.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Futbol",
+        "#Colombia",
+        "#Migrantes",
+        "#EnviarDinero",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-18",
+    "fecha": "2026-12-09",
+    "titulo": "Viernes de diciembre: el reloj no avanza",
+    "tipo": "evergreen",
+    "publico": "Migrantes que trabajan en Chile, Perú y Colombia",
+    "senal": {
+      "texto": "Viernes de diciembre, semana de cansancio acumulado",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Todos se sienten identificados con el viernes eterno antes de fin de año.",
+    "gancho_envio": "Enviar a casa es rápido y sin filas, desde el celular.",
+    "publicar_el": "2026-12-11",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "office worker looking at wall clock",
+        "person relaxing with phone sofa"
+      ],
+      "escenas": [
+        {
+          "texto": "Viernes de diciembre: el reloj no avanza",
+          "resalta": "reloj"
+        },
+        {
+          "texto": "Y tú ya quieres desconectarte",
+          "resalta": "desconectarte"
+        },
+        {
+          "texto": "Enviar a casa, rápido y sin filas",
+          "resalta": "rápido"
+        }
+      ],
+      "duracion": 10,
+      "musica": "humor",
+      "remate": "Rápido y sin filas, desde tu celular",
+      "caption": "Viernes de diciembre: el reloj no avanza. 😅\nSal del trabajo y envía a casa desde el celular, rápido y sin filas.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Viernes",
+        "#Humor",
+        "#Migrantes",
+        "#EnviarDinero",
+        "#Diciembre"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "people leaving work evening city",
+        "friends laughing cafe table"
+      ],
+      "escenas": [
+        {
+          "texto": "Cuando por fin llega la tarde del viernes",
+          "resalta": "tarde"
+        },
+        {
+          "texto": "Respiras, sonríes y piensas en los tuyos",
+          "resalta": "tuyos"
+        },
+        {
+          "texto": "Un envío fácil y listo",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "latino_alegre",
+      "remate": "Cierra la semana pensando en casa",
+      "caption": "Llegó la tarde del viernes. 🙌\nRespira, sonríe y acuérdate de los tuyos con un envío fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Viernes",
+        "#Humor",
+        "#Migrantes",
+        "#EnviarDinero",
+        "#FinDeSemana"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-19",
+    "fecha": "2026-12-09",
+    "titulo": "Vives en Perú o Colombia: también puedes enviar",
+    "tipo": "evergreen",
+    "publico": "Venezolanos que viven en Perú y Colombia",
+    "senal": {
+      "texto": "Venezolanos en Perú y Colombia buscan cómo enviar a su familia en diciembre",
+      "pais": "PE",
+      "url": ""
+    },
+    "porque": "Muchos venezolanos en Perú y Colombia no saben que pueden enviar desde ahí.",
+    "gancho_envio": "Así de fácil es enviar a Venezuela, vivas donde vivas.",
+    "publicar_el": "2026-12-14",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "woman using smartphone street city",
+        "family dinner table latin home"
+      ],
+      "escenas": [
+        {
+          "texto": "Vives en Perú o Colombia: también puedes enviar",
+          "resalta": "también"
+        },
+        {
+          "texto": "Tu familia en Venezuela te espera",
+          "resalta": "Venezuela"
+        },
+        {
+          "texto": "Así de fácil es acompañarla",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 11,
+      "musica": "emotivo",
+      "remate": "Envía a Venezuela desde donde estés",
+      "caption": "¿Eres venezolano en Perú o Colombia? 🇻🇪\nTambién puedes enviar a tu familia con VezMoney.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Venezolanos",
+        "#VenezolanosEnPeru",
+        "#VenezolanosEnColombia",
+        "#EnviarDinero",
+        "#Migrantes"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "av_tepui.jpg",
+      "titulo": "Desde Perú o Colombia a Venezuela: así se envía",
+      "pasos": [
+        "Elige el país desde donde envías",
+        "Cotiza para tu familia en Venezuela",
+        "Confirma y guarda tu comprobante"
+      ],
+      "remate": "Cotiza y envía en vezmoney.com",
+      "musica": "latino_alegre",
+      "caption": "Tres pasos para enviar a Venezuela desde donde vivas. 🇻🇪\nCotiza, confirma y guarda tu comprobante.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Venezuela",
+        "#Venezolanos",
+        "#EnviarDinero",
+        "#Migrantes",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-20",
+    "fecha": "2026-12-09",
+    "titulo": "Ya po, cachai: las palabras que aprendiste sin querer",
+    "tipo": "evergreen",
+    "publico": "Migrantes venezolanos, peruanos y colombianos en Chile",
+    "senal": {
+      "texto": "Humor sobre chilenismos entre migrantes en Chile",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Todo migrante en Chile ya dice «cachai» o «ya po» sin darse cuenta.",
+    "gancho_envio": "Lo que no cambia: enviar a casa es fácil.",
+    "publicar_el": "2026-12-15",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "friends chatting laughing street",
+        "woman laughing on phone call"
+      ],
+      "escenas": [
+        {
+          "texto": "Aprendiste a decir cachai sin darte cuenta",
+          "resalta": "cachai"
+        },
+        {
+          "texto": "Y tu familia pregunta: ¿quién eres tú?",
+          "resalta": "quién"
+        },
+        {
+          "texto": "Lo que no cambia: enviar a casa es fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "humor",
+      "remate": "Cambia el acento, no el cariño",
+      "caption": "Llegaste diciendo «pana», «parce» o «causa» y hoy sale un «ya po». 😂\nCambia el acento, pero el cariño por tu familia sigue igual.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Chilenismos",
+        "#Humor",
+        "#Migrantes",
+        "#Chile",
+        "#EnviarDinero"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "mother talking video call phone",
+        "friends laughing together outdoors"
+      ],
+      "escenas": [
+        {
+          "texto": "Tu mamá no entiende tus palabras nuevas",
+          "resalta": "nuevas"
+        },
+        {
+          "texto": "Pero entiende cuando le escribes a diario",
+          "resalta": "escribes"
+        },
+        {
+          "texto": "Y un envío fácil lo dice todo",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "humor",
+      "remate": "El cariño se entiende en cualquier acento",
+      "caption": "Mamá no entiende tus palabras nuevas, pero sí tu cariño. 😅\nUn envío fácil también habla por ti.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Humor",
+        "#Migrantes",
+        "#Chile",
+        "#FamiliaPrimero",
+        "#EnviarDinero"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-21",
+    "fecha": "2026-12-09",
+    "titulo": "Para quienes trabajan el 24 y el 31",
+    "tipo": "fecha",
+    "publico": "Migrantes que trabajan en fiestas de fin de año",
+    "senal": {
+      "texto": "Turnos de Navidad y Año Nuevo en comercio, reparto y servicios",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Muchos migrantes trabajan en Nochebuena y Fin de Año y se sienten reconocidos.",
+    "gancho_envio": "La familia primero: desde el turno también se acompaña.",
+    "publicar_el": "2026-12-21",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "delivery worker night city bike",
+        "restaurant kitchen staff working"
+      ],
+      "escenas": [
+        {
+          "texto": "Para quienes trabajan el 24 y el 31",
+          "resalta": "trabajan"
+        },
+        {
+          "texto": "Hay mesas que se arman a la distancia",
+          "resalta": "distancia"
+        },
+        {
+          "texto": "La familia primero, aunque sea desde lejos",
+          "resalta": "familia"
+        }
+      ],
+      "duracion": 11,
+      "musica": "emotivo",
+      "remate": "Gracias por el esfuerzo, la familia primero",
+      "caption": "A quienes trabajan en Nochebuena y Año Nuevo: gracias por el esfuerzo. 💙\nDesde el turno también se acompaña a la familia.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Navidad",
+        "#Migrantes",
+        "#Trabajadores",
+        "#FamiliaPrimero",
+        "#EnviarDinero"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "s15.jpg",
+      "titulo": "Tu turno termina, tu envío sigue fácil",
+      "pasos": [
+        "Sal del turno y abre vezmoney.com",
+        "Cotiza para tu familia",
+        "Confirma y guarda tu comprobante"
+      ],
+      "remate": "Cotiza y envía en vezmoney.com",
+      "musica": "emotivo",
+      "caption": "Trabajaste duro y aun así piensas en los tuyos. 💙\nDesde el celular, enviar es fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Navidad",
+        "#Migrantes",
+        "#Trabajadores",
+        "#EnviarDinero",
+        "#FamiliaPrimero"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-22",
+    "fecha": "2026-12-09",
+    "titulo": "La canción de Navidad que ponía mamá",
+    "tipo": "evergreen",
+    "publico": "Migrantes venezolanos, peruanos y colombianos",
+    "senal": {
+      "texto": "Música navideña que activa la nostalgia en diciembre",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Una canción navideña basta para trasladarte a la casa de tu infancia.",
+    "gancho_envio": "Acompañar a los tuyos con un envío fácil, aunque estés lejos.",
+    "publicar_el": "2026-12-19",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "woman listening music headphones smiling",
+        "family cooking together kitchen warm"
+      ],
+      "escenas": [
+        {
+          "texto": "La canción de Navidad que ponía mamá",
+          "resalta": "mamá"
+        },
+        {
+          "texto": "Suena y de pronto estás en casa",
+          "resalta": "casa"
+        },
+        {
+          "texto": "Acompaña a los tuyos con un envío fácil",
+          "resalta": "envío"
+        }
+      ],
+      "duracion": 11,
+      "musica": "emotivo",
+      "remate": "Cerca de casa, aunque estés lejos",
+      "caption": "Suena esa canción y de pronto estás en la cocina de mamá. 🎶\nAcompaña a los tuyos con un envío fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Navidad",
+        "#Nostalgia",
+        "#Migrantes",
+        "#FamiliaPrimero",
+        "#EnviarDinero"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "old radio vintage music",
+        "grandmother smiling holding phone"
+      ],
+      "escenas": [
+        {
+          "texto": "Hay villancicos que suenan solo en tu casa",
+          "resalta": "villancicos"
+        },
+        {
+          "texto": "Los recuerdas cada diciembre, sin falta",
+          "resalta": "diciembre"
+        },
+        {
+          "texto": "Y los tuyos esperan tu cariño",
+          "resalta": "cariño"
+        }
+      ],
+      "duracion": 10,
+      "musica": "emotivo",
+      "remate": "Tu cariño llega con un envío fácil",
+      "caption": "Hay villancicos que solo suenan en tu casa. 🎄\nTu cariño llega con un envío fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Navidad",
+        "#Villancicos",
+        "#Migrantes",
+        "#Nostalgia",
+        "#EnviarDinero"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-23",
+    "fecha": "2026-12-09",
+    "titulo": "Cola de mono y pan de pascua: la Navidad chilena",
+    "tipo": "evergreen",
+    "publico": "Migrantes venezolanos, peruanos y colombianos en Chile",
+    "senal": {
+      "texto": "Temporada navideña en Chile: cola de mono y pan de pascua en todas las mesas",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Es lo primero que prueban en su primera Navidad en Chile y da tema de conversación.",
+    "gancho_envio": "Así de fácil como compartir una mesa: acompañas a casa con un envío.",
+    "publicar_el": "2026-12-19",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "pouring creamy drink into glass festive table",
+        "christmas table family dinner"
+      ],
+      "escenas": [
+        {
+          "texto": "Cola de mono y pan de pascua",
+          "resalta": "Cola"
+        },
+        {
+          "texto": "El sabor de la Navidad chilena se comparte",
+          "resalta": "comparte"
+        },
+        {
+          "texto": "Así de fácil acompañas a casa: cotiza y envía",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 11,
+      "musica": "latino_alegre",
+      "remate": "Así de fácil es enviar a casa",
+      "caption": "Cola de mono y pan de pascua: ya son parte de tu Navidad en Chile 🎄\n¿Cuál probaste primero?\nY a los tuyos allá, los acompañas con un envío fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#NavidadEnChile",
+        "#ColaDeMono",
+        "#PanDePascua",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#Navidad2026"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "christmas fruit cake slice close up",
+        "friends laughing around table holiday"
+      ],
+      "escenas": [
+        {
+          "texto": "Pan de pascua: ¿con frutas confitadas o sin?",
+          "resalta": "¿con"
+        },
+        {
+          "texto": "El debate de cada diciembre en la mesa",
+          "resalta": "debate"
+        },
+        {
+          "texto": "Lo que no se debate: la familia primero",
+          "resalta": "familia"
+        }
+      ],
+      "duracion": 10,
+      "musica": "humor",
+      "remate": "La familia primero, siempre",
+      "caption": "El gran debate de diciembre: ¿pan de pascua con frutas confitadas o sin? 😂\nCuéntanos en los comentarios.\nLo que no se discute: la familia primero.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#PanDePascua",
+        "#NavidadChile",
+        "#Humor",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#LaFamiliaPrimero"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-24",
+    "fecha": "2026-12-09",
+    "titulo": "Natilla y buñuelos: lo que no puede faltar en la novena",
+    "tipo": "fecha",
+    "publico": "Colombianos en Chile y sus familias",
+    "senal": {
+      "texto": "Comienza la Novena de Aguinaldos el 16 de diciembre",
+      "pais": "CO",
+      "url": ""
+    },
+    "porque": "Es el olor y sabor de la Navidad colombiana que más extrañan.",
+    "gancho_envio": "Así de cerca se siente la familia: un envío fácil acompaña la novena.",
+    "publicar_el": "2026-12-16",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "fried dough balls golden plate",
+        "candles family singing christmas carols"
+      ],
+      "escenas": [
+        {
+          "texto": "Natilla y buñuelos, noche uno de la novena",
+          "resalta": "buñuelos"
+        },
+        {
+          "texto": "Villancicos, velitas y toda la familia",
+          "resalta": "familia"
+        },
+        {
+          "texto": "Aunque estés lejos, acompañas con un envío fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 12,
+      "musica": "emotivo",
+      "remate": "Acompaña a los tuyos, aunque estés lejos",
+      "caption": "Hoy empieza la novena 🕯️ Natilla, buñuelos y villancicos.\n¿Cuál es tu buñuelo ideal: redondo y crocante?\nDesde lejos también se acompaña.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#NovenaDeAguinaldos",
+        "#Natilla",
+        "#Buñuelos",
+        "#ColombianosEnChile",
+        "#NavidadColombiana",
+        "#Remesas"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "family dancing living room christmas",
+        "mother cooking kitchen smiling"
+      ],
+      "escenas": [
+        {
+          "texto": "Nueve noches, nueve excusas para reunirse",
+          "resalta": "Nueve"
+        },
+        {
+          "texto": "Y siempre alguien pregunta por los que no están",
+          "resalta": "pregunta"
+        },
+        {
+          "texto": "Un envío fácil les dice: te pensamos",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 11,
+      "musica": "positivo",
+      "remate": "Te pensamos, te acompañamos",
+      "caption": "Nueve noches de reunión y siempre alguien que falta en la mesa 💛\nUn envío es una forma de decir: te pensamos.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Novena",
+        "#FamiliaPrimero",
+        "#Colombia",
+        "#MigrantesColombianos",
+        "#Navidad",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-25",
+    "fecha": "2026-12-09",
+    "titulo": "Pan de jamón: el rey de la mesa venezolana",
+    "tipo": "evergreen",
+    "publico": "Venezolanos en Chile, Perú y Colombia",
+    "senal": {
+      "texto": "Temporada de pan de jamón en la Navidad venezolana",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Es nostalgia pura: todos tienen una opinión sobre quién lo hace mejor.",
+    "gancho_envio": "Así como el pan de jamón se arma con todo, enviar a casa tiene sus pasos claros.",
+    "publicar_el": "2026-12-20",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "bread roll with ham and olives baking",
+        "hands rolling dough kitchen"
+      ],
+      "escenas": [
+        {
+          "texto": "Pan de jamón: el rey de la mesa de diciembre",
+          "resalta": "rey"
+        },
+        {
+          "texto": "Con aceitunas y pasas, o no es pan de jamón",
+          "resalta": "aceitunas"
+        },
+        {
+          "texto": "Y enviar a casa también tiene sus pasos claros",
+          "resalta": "claros"
+        }
+      ],
+      "duracion": 11,
+      "musica": "latino_alegre",
+      "remate": "Enviar a casa, paso a paso",
+      "caption": "Pan de jamón con aceitunas y pasas: ¿team sí o team no? 🥖\nCuéntanos de dónde es tu receta favorita.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#PanDeJamon",
+        "#NavidadVenezolana",
+        "#VenezolanosEnChile",
+        "#Venezuela",
+        "#Remesas",
+        "#Navidad2026"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "grandmother hands kneading dough",
+        "family video call kitchen laughing"
+      ],
+      "escenas": [
+        {
+          "texto": "Abuela amasando y tú mirando por videollamada",
+          "resalta": "videollamada"
+        },
+        {
+          "texto": "Ya hueles el pan aunque estés lejos",
+          "resalta": "hueles"
+        },
+        {
+          "texto": "Acompáñala con un envío fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 11,
+      "musica": "emotivo",
+      "remate": "Cerca de casa, aunque estés lejos",
+      "caption": "Abuela amasando y tú mirando por videollamada 🥹\nEl olor llega igual.\nAcompaña a los tuyos con un envío fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#PanDeJamon",
+        "#Abuela",
+        "#Venezuela",
+        "#MigrantesVenezolanos",
+        "#Familia",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-26",
+    "fecha": "2026-12-09",
+    "titulo": "Navidad y Año Nuevo caen viernes",
+    "tipo": "fecha",
+    "publico": "Migrantes en Chile y Perú",
+    "senal": {
+      "texto": "El 25 de diciembre y el 1 de enero de 2027 son viernes",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Dos fines de semana largos seguidos: planes, descanso y mucha conversación.",
+    "gancho_envio": "Así de fácil es dejar lo de casa resuelto antes de descansar.",
+    "publicar_el": "2026-12-22",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "friends relaxing weekend park sunny",
+        "person smiling looking at phone relaxed"
+      ],
+      "escenas": [
+        {
+          "texto": "Navidad cae viernes. Año Nuevo, también",
+          "resalta": "viernes"
+        },
+        {
+          "texto": "Dos fines de semana largos para descansar",
+          "resalta": "descansar"
+        },
+        {
+          "texto": "Deja lo de casa resuelto: enviar es fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "gancho_urbano",
+      "remate": "Enviar a casa es fácil",
+      "caption": "Navidad y Año Nuevo caen viernes 🙌 ¡Dos fines de semana largos!\n¿Qué planes tienes?\nDeja resuelto lo de casa y descansa tranquilo.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#FinDeSemanaLargo",
+        "#Feriado",
+        "#Navidad2026",
+        "#AñoNuevo2027",
+        "#MigrantesEnChile",
+        "#Humor"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "beach summer holiday people walking",
+        "calendar-free sunny city street people"
+      ],
+      "escenas": [
+        {
+          "texto": "Cuando el feriado cae viernes, se nota",
+          "resalta": "viernes"
+        },
+        {
+          "texto": "Playa, asado o dormir hasta tarde",
+          "resalta": "asado"
+        },
+        {
+          "texto": "Y antes, enviar a casa desde el celular",
+          "resalta": "celular"
+        }
+      ],
+      "duracion": 10,
+      "musica": "humor",
+      "remate": "Desde el celular, a casa",
+      "caption": "Feriado en viernes: ¿playa, asado o dormir hasta tarde? 😎\nAntes de descansar, lo de casa desde el celular.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Feriado",
+        "#Viernes",
+        "#Verano",
+        "#MigrantesEnChile",
+        "#MigrantesEnPeru",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-27",
+    "fecha": "2026-12-09",
+    "titulo": "28 de diciembre: inocentadas",
+    "tipo": "fecha",
+    "publico": "Migrantes venezolanos, colombianos y peruanos",
+    "senal": {
+      "texto": "Día de los Santos Inocentes, 28 de diciembre",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "La fecha de las bromas: todos tienen una historia de inocentada.",
+    "gancho_envio": "Con tu dinero no hay bromas: revisa y confirma con calma.",
+    "publicar_el": "2026-12-28",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "person laughing prank friends surprised",
+        "person reading phone smiling"
+      ],
+      "escenas": [
+        {
+          "texto": "28 de diciembre: cuidado con las inocentadas",
+          "resalta": "inocentadas"
+        },
+        {
+          "texto": "Una broma vale. Con tu dinero, no",
+          "resalta": "no"
+        },
+        {
+          "texto": "Revisa y confirma: así de seguro es enviar",
+          "resalta": "seguro"
+        }
+      ],
+      "duracion": 10,
+      "musica": "humor",
+      "remate": "Revisa antes de confirmar",
+      "caption": "Hoy ojo con las inocentadas 😂 ¿Cuál fue la mejor que te hicieron?\nUna broma vale; con tu envío, revisa los datos y confirma con calma.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Inocentadas",
+        "#SantosInocentes",
+        "#Humor",
+        "#MigrantesEnChile",
+        "#Remesas"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "s19.jpg",
+      "pasos": [
+        "Entra directo a vezmoney.com",
+        "Cotiza y revisa el resumen",
+        "Confirma solo cuando todo esté bien"
+      ],
+      "titulo": "Esto no es inocentada: enviar con cuidado",
+      "remate": "Así de seguro es enviar con nosotros",
+      "musica": "positivo",
+      "caption": "Hoy todos desconfían, y está bien 😅 Entra directo a vezmoney.com, revisa el resumen y confirma cuando todo esté bien.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Inocentadas",
+        "#EnvioSeguro",
+        "#Remesas",
+        "#MigrantesEnChile",
+        "#Tutorial"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-28",
+    "fecha": "2026-12-09",
+    "titulo": "Propósitos 2027: ordenar lo de casa",
+    "tipo": "evergreen",
+    "publico": "Migrantes en Chile, Perú y Colombia",
+    "senal": {
+      "texto": "Cierre de año y lista de propósitos para 2027",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Todos hacen listas de propósitos y la familia siempre está en la primera línea.",
+    "gancho_envio": "Así de fácil es ordenar tus envíos: cotizas, revisas y confirmas.",
+    "publicar_el": "2026-12-30",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "person writing goals notebook new year",
+        "person smiling looking at phone at home"
+      ],
+      "escenas": [
+        {
+          "texto": "Propósitos 2027: la lista que nunca termina",
+          "resalta": "2027"
+        },
+        {
+          "texto": "Gimnasio, ahorrar, aprender algo nuevo",
+          "resalta": "ahorrar"
+        },
+        {
+          "texto": "Y siempre arriba: la familia. Enviar es fácil",
+          "resalta": "familia"
+        }
+      ],
+      "duracion": 11,
+      "musica": "positivo",
+      "remate": "La familia primero",
+      "caption": "Tu lista de propósitos 2027 ✍️ ¿Qué va primero?\nLa familia siempre está arriba, y enviar es fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Propositos2027",
+        "#AñoNuevo",
+        "#MigrantesEnChile",
+        "#LaFamiliaPrimero",
+        "#Remesas"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "gym treadmill person running",
+        "phone alarm morning person stretching"
+      ],
+      "escenas": [
+        {
+          "texto": "Propósito de enero: ir al gimnasio",
+          "resalta": "gimnasio"
+        },
+        {
+          "texto": "Realidad de febrero: el sofá te llama",
+          "resalta": "sofá"
+        },
+        {
+          "texto": "Lo que sí no se te olvida: la familia",
+          "resalta": "familia"
+        }
+      ],
+      "duracion": 10,
+      "musica": "humor",
+      "remate": "Lo que no se te olvida: tu familia",
+      "caption": "Propósito de enero vs realidad de febrero 😅\nLo que nunca se olvida: la familia.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Propositos2027",
+        "#Humor",
+        "#AñoNuevo",
+        "#Migrantes",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-29",
+    "fecha": "2026-12-09",
+    "titulo": "El audio de mamá que no termina",
+    "tipo": "tendencia",
+    "publico": "Migrantes con familia en el país de origen",
+    "senal": {
+      "texto": "Humor compartido: los audios largos de WhatsApp de mamá",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Todos tienen un audio eterno de mamá guardado y les arranca una sonrisa.",
+    "gancho_envio": "Mamá lo cuenta todo en un audio; enviar a casa, en pocos pasos.",
+    "publicar_el": "2026-12-18",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "woman listening audio message smiling headphones",
+        "mother talking phone video call"
+      ],
+      "escenas": [
+        {
+          "texto": "Mamá manda un audio larguísimo de diciembre",
+          "resalta": "audio"
+        },
+        {
+          "texto": "Te cuenta todo: la vecina, el pavo, el clima",
+          "resalta": "todo"
+        },
+        {
+          "texto": "Respóndele con cariño y un envío fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 11,
+      "musica": "humor",
+      "remate": "Mamá en el corazón",
+      "caption": "El audio de mamá: larguísimo, pero lo escuchas completo 🥹\nRespóndele con cariño.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#AudioDeMama",
+        "#Humor",
+        "#MigrantesEnChile",
+        "#Mama",
+        "#Remesas"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "elderly woman smiling phone",
+        "hands holding smartphone typing message"
+      ],
+      "escenas": [
+        {
+          "texto": "Mamá aprendió a mandar stickers",
+          "resalta": "stickers"
+        },
+        {
+          "texto": "Y ahora manda diez por mensaje",
+          "resalta": "diez"
+        },
+        {
+          "texto": "Tú le mandas algo mejor: un envío fácil",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "latino_alegre",
+      "remate": "Cerca de mamá, siempre",
+      "caption": "Mamá descubrió los stickers y no hay vuelta atrás 😂\nTú también puedes sorprenderla con un envío fácil.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Stickers",
+        "#Mama",
+        "#Humor",
+        "#Migrantes",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-30",
+    "fecha": "2026-12-09",
+    "titulo": "Mote con huesillo: llegó el calor a Chile",
+    "tipo": "evergreen",
+    "publico": "Migrantes en Chile",
+    "senal": {
+      "texto": "Inicia el verano en Chile: mote con huesillo en la calle",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Es de las primeras cosas chilenas que aprenden a querer en verano.",
+    "gancho_envio": "Refrescante y simple, como enviar a casa desde el celular.",
+    "publicar_el": "2026-12-21",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "summer street vendor cold drink",
+        "person drinking cold drink sunny day"
+      ],
+      "escenas": [
+        {
+          "texto": "Llegó el verano y con él el mote con huesillo",
+          "resalta": "verano"
+        },
+        {
+          "texto": "Frío, dulce y con la cuchara en mano",
+          "resalta": "dulce"
+        },
+        {
+          "texto": "Simple y fácil, como enviar desde el celular",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 10,
+      "musica": "latino_alegre",
+      "remate": "Enviar es simple y fácil",
+      "caption": "Llegó el verano y con él el mote con huesillo ☀️ ¿Ya lo probaste?\nSimple, fresco... y enviar a casa también lo es.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#MoteConHuesillo",
+        "#VeranoChile",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#Verano2026"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "beach summer crowd walking",
+        "person sunscreen applying summer"
+      ],
+      "escenas": [
+        {
+          "texto": "Primer verano en Chile: ¿vas a la playa?",
+          "resalta": "playa"
+        },
+        {
+          "texto": "Bloqueador, toalla y mucha paciencia",
+          "resalta": "paciencia"
+        },
+        {
+          "texto": "Y lo de casa, resuelto desde el celular",
+          "resalta": "celular"
+        }
+      ],
+      "duracion": 10,
+      "musica": "gancho_urbano",
+      "remate": "Lo de casa, desde el celular",
+      "caption": "Primer verano en Chile: playa, bloqueador y mucha paciencia 🏖️\nY lo de casa, resuelto desde el celular.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#VeranoChile",
+        "#Playa",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#Humor"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-31",
+    "fecha": "2026-12-09",
+    "titulo": "Mientras esperas el metro, cotiza",
+    "tipo": "evergreen",
+    "publico": "Migrantes en Santiago",
+    "senal": {
+      "texto": "Rutina diaria del metro de Santiago con el celular en mano",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Todos usan el celular en el trayecto: es el mejor momento para resolver lo de casa.",
+    "gancho_envio": "Así de fácil es enviar desde el celular, vayas donde vayas.",
+    "pieza_a": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "s27.jpg",
+      "pasos": [
+        "Abre vezmoney.com en tu celular",
+        "Elige el país y cotiza tu envío",
+        "Revisa el resumen y confirma"
+      ],
+      "titulo": "Mientras esperas el metro, envía a casa",
+      "remate": "Así de fácil es enviar desde el celular",
+      "musica": "positivo",
+      "caption": "Metro, micro o caminando: el celular siempre contigo 📱\nEn tres pasos resuelves lo de casa.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#MetroDeSantiago",
+        "#MigrantesEnChile",
+        "#Remesas",
+        "#Tutorial",
+        "#EnvioDeDinero"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "animado",
+      "busqueda": [
+        "subway train arriving platform people",
+        "person with phone commuting city"
+      ],
+      "escenas": [
+        {
+          "texto": "Santiago a la hora punta: todos con el celular",
+          "resalta": "celular"
+        },
+        {
+          "texto": "Unos ven videos, otros responden audios",
+          "resalta": "audios"
+        },
+        {
+          "texto": "Tú, de paso, cotizas tu envío a casa",
+          "resalta": "cotizas"
+        }
+      ],
+      "duracion": 10,
+      "musica": "gancho_urbano",
+      "remate": "Cotiza desde donde estés",
+      "caption": "Santiago a la hora punta: todos mirando el celular 😅\nTú, de paso, cotizas tu envío.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Metro",
+        "#Santiago",
+        "#MigrantesEnChile",
+        "#Humor",
+        "#Remesas"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-32",
+    "fecha": "2026-12-09",
+    "titulo": "Aeropuerto de diciembre: maletas y abrazos",
+    "tipo": "evergreen",
+    "publico": "Migrantes y sus familias",
+    "senal": {
+      "texto": "Temporada de viajes de fin de año en aeropuertos",
+      "pais": "CL",
+      "url": ""
+    },
+    "porque": "Quien viaja a casa lleva encargos, y quien no puede viajar se acuerda más.",
+    "gancho_envio": "Quien no puede viajar igual llega a casa con un envío fácil.",
+    "publicar_el": "2026-12-23",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "airport arrivals hug family reunion",
+        "suitcase airport departure hall"
+      ],
+      "escenas": [
+        {
+          "texto": "Aeropuerto de diciembre: maletas y abrazos",
+          "resalta": "abrazos"
+        },
+        {
+          "texto": "Unos llegan a casa, otros se quedan trabajando",
+          "resalta": "quedan"
+        },
+        {
+          "texto": "Quien se queda también llega, con un envío fácil",
+          "resalta": "llega"
+        }
+      ],
+      "duracion": 12,
+      "musica": "emotivo",
+      "remate": "Llegas a casa, aunque no viajes",
+      "caption": "En diciembre, los aeropuertos se llenan de abrazos ✈️\nSi este año no viajas, igual puedes llegar a casa.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Aeropuerto",
+        "#Navidad",
+        "#MigrantesEnChile",
+        "#FamiliaPrimero",
+        "#Remesas"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "fondo": "ap02.jpg",
+      "pasos": [
+        "Entra a vezmoney.com",
+        "Cotiza tu envío al país de tu familia",
+        "Revisa el resumen y confirma"
+      ],
+      "titulo": "Si no viajas, tu envío llega a casa",
+      "remate": "Cerca de casa, aunque estés lejos",
+      "musica": "emotivo",
+      "caption": "No todos pueden viajar a casa en Navidad, pero sí acompañar 💙\nTres pasos para enviar.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Navidad",
+        "#Remesas",
+        "#MigrantesEnChile",
+        "#Tutorial",
+        "#FamiliaPrimero"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-33",
+    "fecha": "2026-12-09",
+    "titulo": "Gratificación de diciembre en Perú: acuérdate de casa",
+    "tipo": "fecha",
+    "publico": "Venezolanos y otros migrantes que trabajan en Perú, y sus familias",
+    "senal": {
+      "texto": "En Perú la gratificación de Navidad se paga en la primera quincena de diciembre (feriado del 8 y 9 de diciembre en Lima y fechas de pago de fin de año). Dato por verificar en el Ministerio de Trabajo antes de publicar.",
+      "pais": "PE",
+      "url": ""
+    },
+    "porque": "Diciembre trae ingresos extra a quienes trabajan en planilla en Perú, y es cuando más se piensa en la familia que está lejos.",
+    "gancho_envio": "Así de fácil es pasar de cobrar a enviar: cotizas, revisas y confirmas.",
+    "publicar_el": "2026-12-14",
+    "pieza_a": {
+      "plantilla": "animado",
+      "busqueda": [
+        "woman checking smartphone smiling at home",
+        "hands holding phone close up in city street",
+        "family hugging in living room at Christmas"
+      ],
+      "escenas": [
+        {
+          "texto": "Diciembre trae la gratificación",
+          "resalta": "gratificación"
+        },
+        {
+          "texto": "Y en casa siempre hay alguien esperando",
+          "resalta": "casa"
+        },
+        {
+          "texto": "Así de fácil es enviar: cotizas y confirmas",
+          "resalta": "fácil"
+        }
+      ],
+      "duracion": 11,
+      "musica": "positivo",
+      "remate": "Cotiza tu envío en vezmoney.com",
+      "caption": "Llegó diciembre y, con él, la gratificación 🎄\nEn casa siempre hay a quién acordarse.\nAsí de fácil es enviar: cotizas, revisas y confirmas.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#MigrantesEnPerú",
+        "#Gratificación",
+        "#Diciembre",
+        "#Remesas",
+        "#Venezolanos",
+        "#Navidad",
+        "#EnviarDinero"
+      ]
+    },
+    "pieza_b": {
+      "plantilla": "tutorial",
+      "tipo": "pasos",
+      "titulo": "Cobraste tu gratificación: envía a casa en 3 pasos",
+      "fondo": "pe07.jpg",
+      "pasos": [
+        "Cotiza tu envío en vezmoney.com",
+        "Revisa el resumen y los datos de quien recibe",
+        "Confirma y guarda tu comprobante"
+      ],
+      "remate": "Así de fácil es enviar a casa",
+      "nota": "Revisa siempre el resumen antes de confirmar.",
+      "musica": "positivo",
+      "caption": "¿Cobraste tu gratificación? 🎁\nEstos son los 3 pasos para enviar a casa con calma: cotiza, revisa y confirma.\nCotiza y envía en vezmoney.com 💙",
+      "hashtags": [
+        "#VezMoney",
+        "#Gratificación",
+        "#PasoAPaso",
+        "#MigrantesEnPerú",
+        "#Remesas",
+        "#Diciembre",
+        "#EnviarDinero"
+      ]
+    }
+  }
+]
